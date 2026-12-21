@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import { Sparkles, ShoppingBag, Truck, Store, CheckCircle2, ArrowLeft, Gift } from "lucide-react";
-import ProductCard from "@/components/ProductCard";
+import ProductCard from "../components/ProductCard";
 
 const PRODUCTS = [
   {

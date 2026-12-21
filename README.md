@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# STVC New Year Treats Mobile
 
-## Getting Started
+เว็บแอปพลิเคชันแบบ Mobile-First (390×844 px) สำหรับรับคำสั่งจองและคำนวณยอดชำระสินค้าเบเกอรี่เทศกาลปีใหม่ พัฒนาด้วย **Next.js (App Router)** และ **Tailwind CSS** ในธีมสีม่วงเข้มผสมสีฟ้า
 
-First, run the development server:
+## ข้อมูลผู้จัดทำ
+- **ชื่อ-นามสกุล:** [กรอกชื่อ-นามสกุล]
+- **รหัสนักศึกษา:** [กรอกรหัสนักศึกษา]
+- **GitHub Repository:** `mobile-midterm-[รหัสนักศึกษา]`
+- **ลิงก์ Figma (Wireframe & Mockup):** [ใส่ลิงก์ Figma ที่นี่]
+- **ลิงก์เว็บไซต์จริง (Vercel):** [ใส่ลิงก์ Vercel ที่นี่]
 
+## ฟีเจอร์หลัก
+1. **หน้าเลือกสินค้าและกรอกจำนวน (Order Form):** แสดงรายการสินค้าเบเกอรี่เทศกาลปีใหม่, ปุ่มเพิ่ม/ลดจำนวน, ช่องกรอกจำนวนพร้อม Validation (แจ้งเตือนหากติดลบ), และตัวเลือกวิธีรับสินค้า (รับที่จุดจำหน่าย / จัดส่ง)
+2. **หน้าสรุปยอดและเงื่อนไขส่วนลด (Summary & Payment):** คำนวณยอดรวมเรียลไทม์, ตรวจสอบเงื่อนไขส่วนลด (ยอดรวม ≥ 500 บาท ลด 10%), ค่าจัดส่ง (50 บาท เมื่อเลือกจัดส่ง), ยอดมัดจำ 50% และยอดคงเหลือ
+3. **หน้ายืนยันคำสั่งซื้อ (Confirmation):** สร้างรหัสคำสั่งซื้ออัตโนมัติ พร้อมแสดงสถานะเบื้องต้น
+
+## วิธีติดตั้งและรันโปรเจกต์
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+เปิดเบราว์เซอร์ไปที่ `http://localhost:3000`
